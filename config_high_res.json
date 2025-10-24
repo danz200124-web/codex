@@ -1,0 +1,26 @@
+{
+  "preprocessing": {
+    "voxel_size": 0.01,
+    "remove_outliers": true,
+    "outlier_nb_neighbors": 30,
+    "outlier_std_ratio": 1.5
+  },
+  "normal_estimation": {
+    "search_radius": 0.05,
+    "max_nn": 50
+  },
+  "clustering": {
+    "eps": 0.05,
+    "min_samples": 200,
+    "angle_threshold": 15
+  },
+  "kde": {
+    "bin_size": 512,
+    "min_angle_between_sets": 15,
+    "max_sets": 15
+  },
+  "analysis": {
+    "min_points_per_set": 500,
+    "max_fitting_error": 0.05
+  }
+}

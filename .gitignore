@@ -1,0 +1,15 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+*.log
+.idea/
+.vscode/
+env/
+venv/
+.venv/
+dist/
+build/
+output/
+.claude/
